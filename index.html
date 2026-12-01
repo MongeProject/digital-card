@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html data-theme="dark" lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+  <title>
+   Carlos Monge | Digital Card
+  </title>
+  <link href="assets/images/cm-blk-logo.png" rel="icon"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <script defer="True" src="js/profile.js">
+  </script>
+  <script defer="" src="js/script.js">
+  </script>
+  <meta content="Connect with Carlos Monge. Digital contact card and social links." name="description"/>
+ </head>
+ <body>
+  <main class="card">
+   <header class="hero">
+    <img alt="Carlos Monge" class="portrait" src="assets/images/profile-not-bckgnd.png"/>
+    <img alt="CM logo" class="logo" src="assets/images/cm-wht-logo.png"/>
+    <button aria-label="Show QR code" class="qr-button" id="openQR">
+     <svg viewbox="0 0 24 24">
+      <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM21 14v3M14 21h3M19 19h2v2">
+      </path>
+     </svg>
+    </button>
+    <button aria-label="Switch to light mode" class="theme-button" id="themeToggle" title="Switch theme" hidden>
+     ☀
+    </button>
+    <span class="location">
+     ⌖ Richmond, VA
+    </span>
+   </header>
+   <section class="content">
+    <h1>
+     Carlos
+     <span>
+      Monge
+     </span>
+    </h1>
+    <p class="roles">
+     Visionary | Strategist | Autodidact
+    </p>
+    <div class="rule">
+     <img alt="" src="assets/images/cm-wht-logo.png"/>
+    </div>
+    <p class="motto">
+     Quiet Mind. Limitless Vision.
+    </p>
+    <nav aria-label="Contact" class="quick" id="quick">
+    </nav>
+    <a class="save" download="Carlos-Monge.vcf" id="save">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <rect height="16" rx="2" width="20" x="2" y="4">
+      </rect>
+      <circle cx="8" cy="10" r="2">
+      </circle>
+      <path d="M4 17v-1a4 4 0 0 1 8 0v1m3-8h4m-4 4h4m-4 4h4">
+      </path>
+     </svg>
+     Save Contact
+    </a>
+    <h2>
+     Connect With Me
+    </h2>
+    <nav aria-label="Social and payment links" class="social" id="social">
+    </nav>
+   </section>
+   <footer>
+    <svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 400 45">
+     <defs>
+      <lineargradient id="gold">
+       <stop stop-color="#70502b">
+       </stop>
+       <stop offset=".3" stop-color="#ffe4a1">
+       </stop>
+       <stop offset=".6" stop-color="#96703c">
+       </stop>
+       <stop offset=".85" stop-color="#ffe4a1">
+       </stop>
+       <stop offset="1" stop-color="#70502b">
+       </stop>
+      </lineargradient>
+     </defs>
+     <path d="M0 8 Q90 0 180 27 T400 0 L400 15 Q280 48 180 32 T0 25Z" fill="url(#gold)">
+     </path>
+    </svg>
+    <small>
+     © 2026 Carlos Monge
+    </small>
+   </footer>
+  </main>
+  <dialog aria-labelledby="qrTitle" id="qrDialog">
+   <button aria-label="Close" id="closeQR">
+    ×
+   </button>
+   <h2 id="qrTitle">
+    Let's connect
+   </h2>
+   <img alt="QR code for Carlos Monge website" id="qrImage" src="assets/images/qr.png"/>
+   <a id="qrLink">
+    carlosmonge.com
+   </a>
+   <p>
+    Scan to visit my website
+   </p>
+  </dialog>
+ </body>
+</html>
